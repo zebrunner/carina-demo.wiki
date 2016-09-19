@@ -1,6 +1,6 @@
 ## Contents
 
-* [Initial setup][initial-setup]
+* [Initial setup](wiki/Initial-setup)
 * [Configuration and execution][configuration-execution]
 * [Web UI automation][web-automation]
 * [Web services API automation][ws-automaion]
@@ -8,9 +8,3 @@
 * [Database access setup][db-access]
 * [Data-providers usage][data-providers]
 
-[]: wiki/
-[]: wiki/
-[]: wiki/
-[]: wiki/
-[]: wiki/
-[]: wiki/
