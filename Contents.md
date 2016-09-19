@@ -1,5 +1,3 @@
-## Contents
-
 * [Initial setup][initial-setup]
 * [Configuration and execution][Configuration-and-execution]
 * [Web UI automation][Web-UI-automation]
