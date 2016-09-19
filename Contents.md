@@ -8,7 +8,7 @@
 * [Database access setup][db-access]
 * [Data-providers usage][data-providers]
 
-[initial-setup]: wiki/Initial-setup
+[initial-setup]: Initial-setup
 [configuration-execution]: wiki/
 []: wiki/
 []: wiki/
