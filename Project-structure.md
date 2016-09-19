@@ -1,4 +1,4 @@
-
+Carina test project is structured as standard Maven project:
 ```
 carina-demo
 |-- pom.xml
@@ -8,6 +8,6 @@ carina-demo
     |-- testng_suites
     |-- xls
 |-- src/main/java        // Page objects, API domains, utilities
-|-- src/main/resources   // Localization bundles, configuration properties
+|-- src/main/resources   // Localization bundles, configuration properties, MyBatis profiles
     |-- l18n
 ```
