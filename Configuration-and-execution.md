@@ -154,3 +154,20 @@ And get env-specific argument in test in the following way:
 Configuration.getEnvArg("url")
 ```
 As a result you switch between environments just changing env argument in _config.properties file.
+
+### Execution
+There are a few options to execute the test, you may run test suite from Eclipse IDE or initiate test execution from the console using the Maven Surefire plugin built into the Carina framework. Before running tests make sure you downloaded selenium standalone server jar file and started it by the following command:
+```
+java -jar selenium-server-standalone-2.53.0.jar
+```
+
+To run the test suite from Eclipse IDE, just select the required TestNG xml file: Right click > Run As > TestNG suite
+
+![Execution from Eclipse IDE](https://raw.githubusercontent.com/qaprosoft/carina-demo/gh-pages/img/006-Configuration-and-execution.png)
+
+
+To run the same test suite from the console, navigate to the test project root (where pom.xml is located) and execute the following command:
+
+```
+mvn clean -Dsuite=api test
+```
