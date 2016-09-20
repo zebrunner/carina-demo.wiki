@@ -4,7 +4,7 @@ There are multiple properties files located in src/main/resources:
 * **_config.properties** - global test configuration
 * **_database.properties** - database connection properties
 * **_email.properties** - emailable reports config
-* **_testdata.properties** - 
+* **_testdata.properties** - test credentials
 
 All properties may be retrieved in test using R class:
 ```
