@@ -1,4 +1,12 @@
 ### Configuration properties
+There are multiple properties files located in src/main/resources:
+* _api.properties
+* _config.properties
+* _database.properties
+* _email.properties
+* _testdata.properties
+
+
 All project configuration properties are located in **_config.properties** file. In the table below we are providing description for most of parameters:
 <table> 
 	<tr>
