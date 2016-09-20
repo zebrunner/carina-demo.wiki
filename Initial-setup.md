@@ -58,6 +58,8 @@ The command should be executed without '\' symbols on one line, leaving single w
 		<td>1.0</td>
 	</tr>
 </table>
+
+### Import to Eclipse
 If generation finishes successfully, you should see a new project folder with a name equal to the artifactId attribute specified during generation, so navigate to that folder (where pom.xml is located) and execute the following Maven task:
 ```
 mvn clean eclipse:eclipse
@@ -73,4 +75,4 @@ mvn clean eclipse:eclipse
 ```
 Now you are ready to import project into eclipse.
 
-![](https://lh3.googleusercontent.com/vpYGpazyFCvqzn9Bm597DyIah5paKnVAB7IhOjpsjJRXk5SZTI9NGWJhIqS0MqNCT3OSJeCzCbDamAU=w1366-h643-rw)
+![Eclipse view](https://github.com/qaprosoft/carina-demo/blob/gh-pages/img/001-Initial-setup.png?raw=true)
