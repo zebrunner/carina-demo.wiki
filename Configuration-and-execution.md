@@ -9,13 +9,9 @@ There are multiple properties files located in src/main/resources:
 All properties may be retrieved in test using R class:
 ```
 R.API.get("GetUserMethods")
-
 R.CONFIG.get("browser")
-
 R.DATABASE.get("db.url")
-
 R.EMAIL.get("title")
-
 R.TESTDATA.get("user.email")
 ```
 
@@ -140,11 +136,8 @@ All project configuration properties are located in **_config.properties** file.
 Most of the properties may be read in the following way:
 ```
 Configuration.get(Parameter.URL) // returns string value
-
 Configuration.getBoolean(Parameter.AUTO_SCREENSHOT) // returns boolean value
-
 Configuration.getInt(Parameter.SMALL_SCREEN_WIDTH) // returns integer value
-
 Configuration.getDouble(Parameter.BROWSER_VERSION) // returns double value
 ```
 
