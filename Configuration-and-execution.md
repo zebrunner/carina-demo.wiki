@@ -104,12 +104,6 @@ All project configuration properties are located in **_config.properties** file.
 		<td>pwd123</td>
 	</tr>
 	<tr>
-		<td>crypto_key_path</td>
-		<td>Path to crypto key</td>
-		<td>./src/main/resources/crypto.key</td>
-		<td>Valid path to key</td>
-	</tr>
-	<tr>
 		<td>jenkins_url</td>
 		<td>Jenkins URL for job reference in report</td>
 		<td>NULL</td>
