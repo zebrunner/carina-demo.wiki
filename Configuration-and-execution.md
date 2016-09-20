@@ -89,7 +89,7 @@ All project configuration properties are located in **_config.properties** file.
 		<td>email_list</td>
 		<td>Comma-separated list of emails for reports</td>
 		<td>{must_override}</td>
-		<td>tester1@gmail.com,tester2@gmail.com</td>
+		<td>u1@gmail.com,u2@gmail.com</td>
 	</tr>
 	<tr>
 		<td>sender_email</td>
