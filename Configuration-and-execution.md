@@ -1,11 +1,23 @@
 ### Configuration properties
 There are multiple properties files located in src/main/resources:
-* _api.properties
-* _config.properties
-* _database.properties
-* _email.properties
-* _testdata.properties
+* **_api.properties** - API test endpoints reference
+* **_config.properties** - global test configuration
+* **_database.properties** - database connection properties
+* **_email.properties** - emailable reports config
+* **_testdata.properties** - 
 
+All properties may be retrieved in test using R class:
+```
+R.API.get("GetUserMethods")
+
+R.CONFIG.get("browser")
+
+R.DATABASE.get("db.url")
+
+R.EMAIL.get("title")
+
+R.TESTDATA.get("user.email")
+```
 
 All project configuration properties are located in **_config.properties** file. In the table below we are providing description for most of parameters:
 <table> 
@@ -125,4 +137,27 @@ All project configuration properties are located in **_config.properties** file.
 	</tr>
 </table>
 
+Most of the properties may be read in the following way:
+```
+Configuration.get(Parameter.URL) // returns string value
+
+Configuration.getBoolean(Parameter.AUTO_SCREENSHOT) // returns boolean value
+
+Configuration.getInt(Parameter.SMALL_SCREEN_WIDTH) // returns integer value
+
+Configuration.getDouble(Parameter.BROWSER_VERSION) // returns double value
+```
+
 ### Environment specific configuration
+In some cases it is required to support multiple environments for testing. Let's assume we have STAG and PROD environments which have different application URLs. In this case we need specify the following properties in _config.properties:
+```
+env=DEMO
+STAG.url=http://stag-app-server.com
+PROD.url=http://prod-app-server.com
+```
+
+And get env-specific argument in test in the following way:
+```
+Configuration.getEnvArg("url")
+```
+As a result you switch between environments just changing env argument in _config.properties file.
