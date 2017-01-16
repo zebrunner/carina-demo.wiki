@@ -1,7 +1,7 @@
 ## Mobile automation
 
 ##### Table of Contents  
-[ExtendedWebElement](#exWebEl)
+[ExtendedWebElement](#exWebEl)  
 [Mobile Configuration](#configuration)
 
 <a name="configuration"/>
