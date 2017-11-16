@@ -252,3 +252,33 @@ You can simple transform ExtendedWebElement to WebElement using getElement() met
    Point point = element.getElement().getLocation();
    Dimension dim = element.getElement().getSize();
 ```   
+
+### **CustomTypeFactory and @DeviceType**
+Carina provides a solution to mobile testing on iOS/Android platforms with the same test-code. For both platforms you should use [Page Object Design Pattern](http://www.seleniumhq.org/docs/06_test_design_considerations.jsp#page-object-design-pattern) but in a bit improved way. Each page has 3 realizations in 3 packages:
+- common page Base in common package with common methods and elements;
+- iOS page in ios package with iOS methods and elements;
+- Android page in android package with Android methods and elements;
+iOS and Android pages should extends Base Page and have the same name. Annotation @DeviceType would provide information about device type and parent (common) page.
+**Example:**
+Common (Base) Page
+``` 
+public abstract class RecordFinishScreenBase extends AbstractPage {
+}
+``` 
+Android Page
+``` 
+@DeviceType(pageType = Type.ANDROID_PHONE, parentClass = RecordFinishScreenBase.class)
+public class RecordFinishScreen extends RecordFinishScreenBase {
+}
+``` 
+iOS page
+``` 
+@DeviceType(pageType = Type.IOS_PHONE, parentClass = RecordFinishScreenBase.class)
+public class RecordFinishScreen extends RecordFinishScreenBase {
+}
+``` 
+Carina will get the right version according to using driver (identified in _config.properties) if you will create new page using CustomTypeFactory
+**Example:**
+``` 
+RecordFinishScreenBase recordFinishSB = CustomTypePageFactory.initPage(RecordFinishScreenBase.class);
+``` 
