@@ -282,3 +282,13 @@ Carina will get the right version according to using driver (identified in _conf
 ``` 
 RecordFinishScreenBase recordFinishSB = CustomTypePageFactory.initPage(RecordFinishScreenBase.class);
 ``` 
+
+### **AbstractTest**
+AbstractTest is Carina class which should be used as base for all test classes (your test class should extends AbstractTest).This class provides necessary before- and after- class methods including integration with Jira, TestRail and S3.
+
+### **IosUtils and AndroidUtils**
+This static classes provides a scope of useful methods like: tap, scroll, swipe, scroll with JavaScript,  hideKeydboard and etc. Classes could be accessed by import ‘com.qaprosoft.carina.core.foundation.utils.ios.IosUtils’ or ‘com.qaprosoft.carina.core.foundation.utils.ios.AndroidUtils’
+
+### **Device.class**
+Class provides a scope of methods for Android using ADB like: installApp, unnstallApp, reinstall App, startRecording, stopRecording, dropFile,getFullPackageByName, getInstalledPackages,isAppInstall, getScreenState, screenOn, screenOff, clearAppData, getApkVersion, downloadFileFromJar.  Classes could be accessed by import 
+‘com.qaprosoft.carina.core.foundation.webdriver.device.Device’
