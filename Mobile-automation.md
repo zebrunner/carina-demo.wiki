@@ -69,6 +69,12 @@ All project configuration properties are located in **_config.properties** file.
                 <td>true</td>
 		<td>true</td>
 	</tr>
+        <tr>
+		<td>capabilities.newCommandTimeout</td>
+		<td>Timeout before new command, extremly useful during debugging</th>
+                <td>180</td>
+		<td>1800</td>
+	</tr>
 </table>
 
 ## **Examples:**
@@ -134,7 +140,13 @@ The simpliest way to find ExtendedWebElement is using annotation @FindBy. The @F
     @FindBy(id = "com.ua.record.debug:id/spinner_text")
     private List <ExtendedWebElement> unitsVersions;
 ```   
-
+Also for iOS platform @Predicate is avaliable.
+**Example:**
+```   
+    @FindBy(xpath = "name CONTAINS 'Share'")
+    @Predicate
+    protected ExtendedWebElement privacySettingsBtn;
+```  
 
 <a name="methods"/>
 ### **ExtededWebElement's methods**
