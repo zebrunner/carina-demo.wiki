@@ -16,54 +16,52 @@ All project configuration properties are located in **_config.properties** file.
 		<th>Example</th>
 	</tr>
         <tr>
-		<td>driver_type</td>
-		<td>Type of driver which is needed for automation</th>
-                <td>{must_override}</td>
-		<td>mobile</td>
-	</tr>
-        <tr>
-		<td>mobile_device_name</td>
-		<td>Device name for report</th>
-                <td>{must_override}</td>
-		<td>Sumsung_Galaxy_J5</td>
-	</tr>
-        <tr>
-		<td>mobile_device_type</td>
-		<td>Type of device</th>
-                <td>{must_override}</td>
-		<td>phone</td>
-	</tr>
-        <tr>
-		<td>mobile_devices</td>
-		<td>Information about using device, divided by ";" for different devices and "|" for different parametrs</th>
-                <td>{must_override}</td>
-		<td>;Sumsung J5|phone|ANDROID
-                     |5.1|759b543c
-                     |http://localhost:4723/wd/hub</td>
-	</tr>
-        <tr>
-		<td>mobile_platform_name</td>
-		<td>Name of using mobile platform</th>
+		<td>capabilities.platformName</td>
+		<td>Name of automation platform</th>
                 <td>{must_override}</td>
 		<td>Android/iOS</td>
 	</tr>
         <tr>
-		<td>mobile_platform_version</td>
-		<td>Version of mobile platform</th>
-                <td>{must_override}</td>
-		<td>6.0.1</td>
+		<td>capabilities.deviceName</td>
+		<td>Device name for execution</th>
+                <td>*</td>
+		<td>Sumsung_Galaxy_J5</td>
 	</tr>
         <tr>
-		<td>mobile_automation_name</td>
-		<td>Name of programm using for automation</th>
+		<td>capabilities.deviceType</td>
+		<td>Type of device</th>
                 <td>{must_override}</td>
-		<td>Appium</td>
+		<td>phone/simulator</td>
 	</tr>
         <tr>
-		<td>mobile_app</td>
-		<td>Path application which is tested, should be the same as in Appium settings</th>
+		<td>capabilities.platformVersion</td>
+		<td>Version of testing platform</th>
                 <td>{must_override}</td>
-		<td>D:/application.apk</td>
+		<td>10.3</td>
+	</tr>
+        <tr>
+		<td>capabilities.automationName</td>
+		<td>Appium for Android under 7,0, uiautomator2 for Android 7.0+, XCUITest for iOS</th>
+                <td>{must_override}</td>
+		<td>XCUITest</td>
+	</tr>
+        <tr>
+		<td>capabilities.app</td>
+		<td>Path to app</th>
+                <td>{must_override}</td>
+		<td>/User/Automation/App.app</td>
+	</tr>
+        <tr>
+		<td>capabilities.udid</td>
+		<td>Unique Device ID</th>
+                <td>{must_override}</td>
+		<td>23AEE92B-7088-4CEE-BBD4-C02B70C111B2</td>
+	</tr>
+        <tr>
+		<td>capabilities.noSign</td>
+		<td></th>
+                <td>true</td>
+		<td>true</td>
 	</tr>
         <tr>
 		<td>mobile_app</td>
@@ -72,10 +70,10 @@ All project configuration properties are located in **_config.properties** file.
 		<td>180</td>
 	</tr>
         <tr>
-		<td>mobile_device_udid</td>
-		<td>Unique Device ID</th>
-                <td>{must_override}</td>
-		<td>759b543c</td>
+		<td>capabilities.autoGrantPermissions</td>
+		<td>Permission for all phone additional actions, like using camera</th>
+                <td>true</td>
+		<td>true</td>
 	</tr>
 </table>
 
@@ -83,29 +81,27 @@ All project configuration properties are located in **_config.properties** file.
 1) For Android:
 ```
 #=============== Android Mobile ======================#
-mobile_devices=;Sumsung Galaxy J5|phone|ANDROID|5.1|192.168.56.101:5555|http://localhost:4723/wd/hub
-mobile_device_type=phone
-mobile_device_name=Sumsung Galaxy J5
-mobile_platform_name=Android
-mobile_platform_version=5.1.1
-mobile_browser_name=NULL
-mobile_automation_name=Appium
-mobile_app=D:/application1.apk
-mobile_new_command_timeout=180
-mobile_device_udid=759b543c
+capabilities.automationName=Appium
+capabilities.appPackage=
+capabilities.deviceName=Lenovo
+capabilities.udid=dc0dc6a9
+capabilities.noSign=true
+capabilities.deviceType=phone
+capabilities.app=<path_to_apk>
+capabilities.platformName=ANDROID
+capabilities.autoGrantPermissions=true
 #=====================================================#
 ```
 2) For iOS:
 ```
 #=================== iOS Mobile ======================#
-mobile_devices=;iPhone 6|phone|iOS|9.3||http://0.0.0.0:4723/wd/hub
-mobile_device_name=iPhone 6
-mobile_platform_name=iOS
-mobile_platform_version=9.3
-#mobile_automation_name=Appium
-mobile_app=/Users/administrator/Downloads/Record.app
-mobile_new_command_timeout=180
-mobile_device_udid=4addd1a575612c6036012dc9f83b925aa11e115a
+capabilities.platformName=iOS
+capabilities.deviceName=*
+capabilities.deviceType=simulator
+capabilities.platformVersion=10.3
+capabilities.automationName=XCUITest
+capabilities.app=/Users/andrei_litsvin/Documents/builds/ios/MapMyRun.app
+capabilities.udid=23AEE92B-7088-4CEE-BBD4-C02B70C111B2
 #=====================================================#
 ```
 
