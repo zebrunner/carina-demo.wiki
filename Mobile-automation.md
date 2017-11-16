@@ -64,12 +64,6 @@ All project configuration properties are located in **_config.properties** file.
 		<td>true</td>
 	</tr>
         <tr>
-		<td>mobile_app</td>
-		<td>New implicit timeout in seconds to wait for element for mobile automation</th>
-                <td>120</td>
-		<td>180</td>
-	</tr>
-        <tr>
 		<td>capabilities.autoGrantPermissions</td>
 		<td>Permission for all phone additional actions, like using camera</th>
                 <td>true</td>
