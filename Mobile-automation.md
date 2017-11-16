@@ -3,7 +3,7 @@
 ##### Table of Contents  
 [Mobile Configuration](#configuration)  
 [ExtendedWebElement](#exWebEl)
-[CustomTypeFactory and @DeviceType](#customTypeFactory)
+[CustomTypeFactory and DeviceType](#customTypeFactory)
 
 <a name="configuration"/>
 ### **Mobile Configuration**
@@ -255,7 +255,7 @@ You can simple transform ExtendedWebElement to WebElement using getElement() met
 ```   
 
 <a name="customTypeFactory"/>
-### **CustomTypeFactory and @DeviceType**
+### **CustomTypeFactory and DeviceType**
 Carina provides a solution to mobile testing on iOS/Android platforms with the same test-code. For both platforms you should use [Page Object Design Pattern](http://www.seleniumhq.org/docs/06_test_design_considerations.jsp#page-object-design-pattern) but in a bit improved way. Each page has 3 realizations in 3 packages:
 - common page Base in common package with common methods and elements;
 - iOS page in ios package with iOS methods and elements;
