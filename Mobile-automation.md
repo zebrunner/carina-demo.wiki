@@ -1,9 +1,9 @@
 ## Mobile automation
 
 ##### Table of Contents  
-<p>[Mobile Configuration](#configuration)  </p>
-<p>[ExtendedWebElement](#exWebEl)</p>
-<p>[CustomTypeFactory and @DeviceType](#customTypeFactory)</p>
+[Mobile Configuration](#configuration)  
+[ExtendedWebElement](#exWebEl)
+[CustomTypeFactory and @DeviceType](#customTypeFactory)
 
 <a name="configuration"/>
 ### **Mobile Configuration**
