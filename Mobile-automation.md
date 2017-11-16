@@ -259,6 +259,7 @@ Carina provides a solution to mobile testing on iOS/Android platforms with the s
 - iOS page in ios package with iOS methods and elements;
 - Android page in android package with Android methods and elements;
 iOS and Android pages should extends Base Page and have the same name. Annotation @DeviceType would provide information about device type and parent (common) page.
+
 **Example:**
 Common (Base) Page
 ``` 
